@@ -1,6 +1,9 @@
 ## Architecture Diagram
 ![Sprint 1 Architecture Diagram](https://github.com/xiaoran-MENG/crave/assets/59758243/2fb72868-d079-4fee-b9b9-f6868a46663d)
 
+![Architecture Diagram with Tech Stack](https://github.com/xiaoran-MENG/crave/assets/59758243/319efe0c-5ca4-42b8-9579-3c6c335d7a77)
+
+
 ## Design Mockups
 
 ### Account Feature Mockup
