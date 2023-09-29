@@ -1,33 +1,33 @@
 ## Sprint 1
 ### Meeting Notes
 
-#### Sept 14th: 12:30-12:45 PM: 
+#### Sept 14th @ 12:30 - 12:45 PM: 
 - Briefly met to discuss project technologies and group members.
 - Attendance: Koye, Eddie, Xiaoran
 
-#### Sept 21st: 12:30-1 PM: 
+#### Sept 21st @ 12:30 - 1 PM: 
 - Discussed project proposal ideas and potential core features.
 - Attendance: Koye, Eddie, Xiaoran
 
-#### Sept 21st: 5 - 6:15 PM: 
+#### Sept 21st @ 5 - 6:15 PM: 
 - Created and worked on project proposal slides as a group.
 - Attendance: Koye, Eddie, Xiaoran
 
-#### Sept 22nd: 5:30 - 6:30 PM: 
+#### Sept 22nd @ 5:30 - 6:30 PM: 
 - Meeting with TA to discuss project proposal.
 - Notes: ignore driver side, must be functional for restaurants to accept orders, implement geographic data between restaurants and customer locations (postgis), postgres database suggested, first sprint should include accounts, dashboard, ordering features, nginx for reverse proxy mentioned, check TA’s linkedin for some spring tutorials
 - Attendance: Koye, Eddie, Xiaoran
 
-#### Sept 24th: 4 - 5 pm: 
+#### Sept 24th @ 4 - 5 PM: 
 - Meeting to divide the work for the presentation.
 - Setup the github webhook on discord to notify the team whenever there is a change to the repo.
 - Attendance: Koye, Xiaoran, Jared
 
-#### Sept 25th: 5 - 6 PM: 
+#### Sept 25th @ 5 - 6 PM: 
 - Meeting to finalize project presentation slides and preparations for next day presentation.
 - All in attendance 
 
-#### Sept 28th: 5-6 PM:
+#### Sept 28th @ 5 - 6 PM:
 - Meeting to finish the project proposal.
 - Decided to prioritize the Account, Dashboards, and Ordering features for Sprint 2, implementing minimal functionality for each to satisfy testing and users (Minimum Viable Product)
 - Created the Architecture Diagram
