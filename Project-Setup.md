@@ -2,9 +2,27 @@
 
 ## Backend
 
-### `Java 21`
+### `Java 21` Installation
 - [Download Java 21](https://www.oracle.com/ca-en/java/technologies/downloads/#jdk21-windows)
 - Click `x64 installer` to install
+- Open the file and proceed to click `Next`.
+- Keep the destination folder as default i.e. `C:\Program Files\Java\jdk-21`
+- Click `Next` and wait until the installation has finished.
+- Copy the path where you installed the java 21 i.e. `C:\Program Files\Java\jdk-21`
+- Search for `Edit the System environment variables` in the search bar, and open the application.
+- In the `Advanced` tab, open the `Environment Variables`
+- Under the `System Variables`, double click the `Path` key to open the `Edit environment variable` window
+- Click `New` and paste the path that you copied i.e. `C:\Program Files\Java\jdk-21`
+- Click `Ok` for all the opened windows
+
+![Environment Variables setup](https://github.com/xiaoran-MENG/crave/assets/59758243/2fcff1e2-9f01-446c-98b0-bba4138b5495)
+
+- Confirm that `java 21` has been installed properly by opening the `command prompt`
+- Enter the command `java -version`
+- You should see the following message:
+
+![Java Installed](https://github.com/xiaoran-MENG/crave/assets/59758243/43afe2af-aae1-474e-b29c-82c4c4f53fe8)
+
 
 ### `IntelliJ IDE`
 - [IntelliJ IDE Community Edition](https://www.jetbrains.com/idea/download/?section=windows)
