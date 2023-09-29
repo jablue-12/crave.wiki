@@ -29,7 +29,7 @@
 
 ![Intellij installation](https://github.com/xiaoran-MENG/crave/assets/59758243/8257ab71-6a4c-4aab-bb33-81bb531a8471)
 
-- Update the Settings to `Reformat the code whenever the file is saved by going to `Settings/Tools/Actions on Save`
+- Update the Settings to `reformat the code` whenever the file is saved by going to `Settings/Tools/Actions on Save`
 
 ![Reformat code when saved](https://github.com/xiaoran-MENG/crave/assets/59758243/d9a9b25b-4b92-49eb-8306-8a5e586b566b)
 
