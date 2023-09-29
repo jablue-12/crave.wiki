@@ -9,11 +9,11 @@
 - Discussed project proposal ideas and potential core features.
 - Attendance: Koye, Eddie, Xiaoran
 
-##### Sept 21st: 5 - 6:15 PM: 
+#### Sept 21st: 5 - 6:15 PM: 
 - Created and worked on project proposal slides as a group.
 - Attendance: Koye, Eddie, Xiaoran
 
-##### Sept 22nd: 5:30 - 6:30 PM: 
+#### Sept 22nd: 5:30 - 6:30 PM: 
 - Meeting with TA to discuss project proposal.
 - Notes: ignore driver side, must be functional for restaurants to accept orders, implement geographic data between restaurants and customer locations (postgis), postgres database suggested, first sprint should include accounts, dashboard, ordering features, nginx for reverse proxy mentioned, check TA’s linkedin for some spring tutorials
 - Attendance: Koye, Eddie, Xiaoran
