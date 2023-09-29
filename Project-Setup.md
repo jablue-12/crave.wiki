@@ -1,5 +1,8 @@
 ## Frontend
 
+### `NodeJS installation`
+- Download [Node.js version 18.x.x](https://nodejs.org/en)
+
 ## Backend
 
 ### `Java 21` Installation
