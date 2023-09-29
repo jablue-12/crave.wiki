@@ -26,3 +26,5 @@
 
 ### `IntelliJ IDE`
 - [IntelliJ IDE Community Edition](https://www.jetbrains.com/idea/download/?section=windows)
+
+![Intellij installation](https://github.com/xiaoran-MENG/crave/assets/59758243/8257ab71-6a4c-4aab-bb33-81bb531a8471)
