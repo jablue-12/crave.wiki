@@ -34,6 +34,10 @@
 - Created the mockup for the Account feature (Dashboards, and Ordering are WIP)
 - Attendance: Eddie, Koye, Jared
 
+#### Sept 29th @ 5 - 5:30 PM:
+- Meeting with TA for Sprint 1 evaluation
+- Finished up last edits for project proposal for submission
+- Attendance: Eddie, Koye, Jared
 
 ## Sprint 2
 
