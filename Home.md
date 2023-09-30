@@ -6,7 +6,7 @@ Crave is a food ordering application that allows users to conveniently order dis
 ## Team Members
 | Name       		| Email   		  | Role                  |
 |-----------------------|-------------------------|-----------------------|
-| Xiaoran (David) Meng	| mengx5@myumanitoba.ca	  | Frontend Developer 	  |			
-| Koye Fatoki 	        | fatokioo@myumanitoba.ca | Backend Developer     |    	      					
-| Eddie Wat        	| wate@myumanitoba.ca	  | Frontend Developer	  |  
-| Jared Castillo        | castil13@myumanitoba.ca | Full Stack Developer  |
+| Xiaoran (David) Meng	| mengx5@myumanitoba.ca	  | Frontend Engineer 	  |			
+| Koye Fatoki 	        | fatokioo@myumanitoba.ca | Backend Engineer     |    	      					
+| Eddie Wat        	| wate@myumanitoba.ca	  | Frontend Engineer	  |  
+| Jared Castillo        | castil13@myumanitoba.ca | Full Stack Engineer  |
