@@ -1,5 +1,26 @@
 ## Branching
 
+When doing a dev task, make sure to branch off from `develop`. You can do this by:
+- pulling the new changes from `develop` using the command `git pull` assuming that you are already in the `develop` branch.
+- create a branch using the command `git checkout -b yourBranchName`
+
+Naming Convention
+- For frontend, the convention for naming the branch is `frontend/sprintN/title-of-task`, where N is the sprint number.
+- For backend, the convention for naming the branch is `backend/sprintN/title-of-task`, where N is the sprint number. 
+
 ## Commit
+
+The structure when committing is:
+- Title of the task
+- Description of the task/work done
+- tagging the issue #
+
+For example:
+
+<img width="430" alt="sample-commit" src="https://github.com/jablue-12/crave/assets/59758243/26551044-b844-409a-9305-01ecf524a02f">
+
+- `Update README.md` is the title of the commit
+- `Adjusted the readme file for frontend` is the description
+- `#18` is the issue that links to this [page](https://github.com/jablue-12/crave/issues/18)
 
 ## Pull Request
