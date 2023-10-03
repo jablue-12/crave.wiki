@@ -30,3 +30,6 @@ For example:
 
 <img width="941" alt="image" src="https://github.com/jablue-12/crave/assets/59758243/f0c4a0d3-8115-4204-9dbd-bb83ec6a979e">
 
+- Wait for approval from other team members.
+- tbc
+
