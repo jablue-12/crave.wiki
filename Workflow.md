@@ -21,7 +21,7 @@ For example:
 
 - `Update README.md` is the title of the commit
 - `Adjusted the readme file for frontend` is the description
-- `#18` is the issue that links to this [page](https://github.com/jablue-12/crave/issues/18)
+- `#18` is the issue that links to this [issue page](https://github.com/jablue-12/crave/issues/18)
 
 ## Pull Request
 
