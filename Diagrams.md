@@ -3,6 +3,9 @@
 
 ![Architecture Diagram with Tech Stack](https://github.com/xiaoran-MENG/crave/assets/59758243/319efe0c-5ca4-42b8-9579-3c6c335d7a77)
 
+### Database architecture 
+![Screen Shot 2023-10-03 at 6 41 30 PM](https://github.com/jablue-12/crave/assets/84928885/d5593615-8d50-468c-a278-7fe3b643110c)
+
 
 ## Design Mockups
 
@@ -14,6 +17,3 @@
 ### Ordering Feature Mockup
 
 ### Comments/Ratings Mockup
-
-### Database architecture 
-![Screen Shot 2023-10-03 at 6 41 30 PM](https://github.com/jablue-12/crave/assets/84928885/d5593615-8d50-468c-a278-7fe3b643110c)
