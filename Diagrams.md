@@ -15,5 +15,5 @@
 
 ### Comments/Ratings Mockup
 
-### Real-Time Analytics Mockup
-
+### Database architecture 
+![Screen Shot 2023-10-03 at 6 41 30 PM](https://github.com/jablue-12/crave/assets/84928885/d5593615-8d50-468c-a278-7fe3b643110c)
