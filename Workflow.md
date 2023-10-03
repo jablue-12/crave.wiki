@@ -2,7 +2,7 @@
 
 When doing a dev task, make sure to branch off from `develop`. You can do this by:
 - pulling the new changes from `develop` using the command `git pull` assuming that you are already in the `develop` branch.
-- create a branch using the command `git checkout -b yourBranchName`
+- create a branch using the command `git checkout -b yourBranchName`. Check below for naming the branch name.
 
 Naming Convention
 - For frontend, the convention for naming the branch is `frontend/sprintN/title-of-task`, where N is the sprint number.
@@ -24,3 +24,9 @@ For example:
 - `#18` is the issue that links to this [page](https://github.com/jablue-12/crave/issues/18)
 
 ## Pull Request
+
+- Create a pull request by going to the `Pull Request` tab and click `New Pull Request`.
+- Base your branch to `develop` as shown below and then click `Create Pull Request`: 
+
+<img width="941" alt="image" src="https://github.com/jablue-12/crave/assets/59758243/f0c4a0d3-8115-4204-9dbd-bb83ec6a979e">
+
