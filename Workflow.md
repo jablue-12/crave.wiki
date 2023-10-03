@@ -25,7 +25,7 @@ For example:
 
 ## Pull Request
 
-- Create a pull request by going to the `Pull Request` tab and click `New Pull Request`.
+- Once you are done with your task, create a pull request by going to the `Pull Request` tab and click `New Pull Request`.
 - Base your branch to `develop` as shown below and then click `Create Pull Request`: 
 
 <img width="941" alt="image" src="https://github.com/jablue-12/crave/assets/59758243/f0c4a0d3-8115-4204-9dbd-bb83ec6a979e">
