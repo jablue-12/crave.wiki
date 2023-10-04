@@ -36,3 +36,5 @@
 
 ![Reformat code when saved](https://github.com/xiaoran-MENG/crave/assets/59758243/d9a9b25b-4b92-49eb-8306-8a5e586b566b)
 
+### Postgress DB
+- Download [PostgressSQL version 16](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
