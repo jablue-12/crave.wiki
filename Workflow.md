@@ -35,4 +35,9 @@ For example:
 
 ![Squash and Merge](https://github.com/jablue-12/crave/assets/59758243/9a2e66e7-f3c2-40a2-928a-0d5572743b63)
 
+- After successfully merging the changes to `develop`, open the issue related to your work and click `Close Issue` as shown below:
+
+![Close Issue](https://github.com/jablue-12/crave/assets/59758243/215be310-e85f-4bb8-8481-99c57faab8d6)
+
+
 
