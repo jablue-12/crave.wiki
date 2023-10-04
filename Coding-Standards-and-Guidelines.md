@@ -1,8 +1,8 @@
 ## Frontend (ReactJs)
 
-Sample commit 
+Have a structure that is similar to this:
 
-<img width="430" alt="sample-commit" src="https://github.com/xiaoran-MENG/crave/assets/59758243/8bc78287-9229-4b52-aac2-0d8c4b3c5bc0">
+![React Standard](https://github.com/jablue-12/crave/assets/59758243/60950d5f-a5aa-40e9-bf0b-7f1b1dd1333e)
 
 
 ## Backend (Java)
