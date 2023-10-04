@@ -38,3 +38,4 @@
 
 ### Postgress DB
 - Download [PostgressSQL version 16](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
+- Installation Tutorial can be found [here](https://www.youtube.com/watch?v=HmziePvMwkE)
