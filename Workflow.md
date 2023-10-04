@@ -6,7 +6,8 @@ When doing a dev task, make sure to branch off from `develop`. You can do this b
 
 Naming Convention
 - For frontend, the convention for naming the branch is `frontend/sprintN/title-of-task`, where N is the sprint number.
-- For backend, the convention for naming the branch is `backend/sprintN/title-of-task`, where N is the sprint number. 
+- For backend, the convention for naming the branch is `backend/sprintN/title-of-task`, where N is the sprint number.
+- If the branch is not related to `frontend` or `backend`, the convention is `sprintN/title-of-task`, where N is the sprint number.
 
 ## Commit
 
