@@ -31,5 +31,8 @@ For example:
 <img width="941" alt="image" src="https://github.com/jablue-12/crave/assets/59758243/f0c4a0d3-8115-4204-9dbd-bb83ec6a979e">
 
 - Wait for approval from other team members.
-- tbc
+- Once PR is approved, Select `Squash and Merge` so that it will squash many commits into a single commit for easily tracking the git logs as shown below:
+
+![Squash and Merge](https://github.com/jablue-12/crave/assets/59758243/9a2e66e7-f3c2-40a2-928a-0d5572743b63)
+
 
