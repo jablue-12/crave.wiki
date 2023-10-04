@@ -40,7 +40,7 @@
 - Attendance: Eddie, Koye, Jared
 
 #### Oct 4th @ 5:30 - 7 PM:
-- Meeting with the group to create dev tasks for each user story that are in `sprint 2`
+- Meeting with the group to create dev tasks for each user story that are in sprint 2
 - Divided our work based on the dev tasks that were created
 - Discussed the database architecture for the application. See [Diagram](https://github.com/jablue-12/crave/wiki/Diagrams#database-architecture)
 - Attendance: David, Koye, Jared
