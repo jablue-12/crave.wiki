@@ -45,7 +45,7 @@ We should squash and rebase our working branch so that the working branch only h
 
 ![rebase-interface](https://github.com/jablue-12/crave/assets/59758243/bc20434b-e3ed-4c88-ad1b-a1019dbb1602)
 
-4. If you only have 1 commit, then simply hit `esc` key and exit the terminal by using `wq`. If you have more than 1 commit, then select the commit that you want to keep by adding `pick` or `p` for shortcut, and add `f` to the commits that you want to squash.
+4. If you only have 1 commit, then simply hit `esc` key and exit the terminal by using `wq` and proceed to step 6. If you have more than 1 commit, select the commit that you want to keep by adding `pick` or `p` for shortcut, and add `f` to the commits that you want to squash.
 - If you want to reword the commit that you want to keep, simply change `pick` to `r` for `reword`ing the commit.
 
 <img width="737" alt="image" src="https://github.com/jablue-12/crave/assets/59758243/16b3b766-ddb4-4f23-ba28-b7af27d47277">
