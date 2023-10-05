@@ -32,13 +32,30 @@ For example:
 <img width="941" alt="image" src="https://github.com/jablue-12/crave/assets/59758243/f0c4a0d3-8115-4204-9dbd-bb83ec6a979e">
 
 - Wait for approval from other team members.
-- Once PR is approved, Select `Squash and Merge` so that it will squash many commits into a single commit for easily tracking the git logs as shown below:
+- Once PR is approved, squash your commits and rebase the branch to develop. See the steps below.
 
-![Squash and Merge](https://github.com/jablue-12/crave/assets/59758243/9a2e66e7-f3c2-40a2-928a-0d5572743b63)
+### Squash and Rebase
 
-- After successfully merging the changes to `develop`, open the issue related to your work and click `Close Issue` as shown below:
+We should squash and rebase our working branch so that the working branch only has single commit when merging to `develop` for easily tracking the git logs.
 
-![Close Issue](https://github.com/jablue-12/crave/assets/59758243/215be310-e85f-4bb8-8481-99c57faab8d6)
+1. Go to your working branch.
+2. Get the latest changes from `develop` branch. You can do this by doing the following `git fetch origin develop:develop`
+- This step gets the changes from `develop` even if you are in a different branch. This avoids the step of switching to `develop` and doing a `git pull`
+3. Do `git rebase -i develop` to open the interface for rebasing
+
+![rebase-interface](https://github.com/jablue-12/crave/assets/59758243/bc20434b-e3ed-4c88-ad1b-a1019dbb1602)
+
+4. If you only have 1 commit, then simply hit `esc` key and exit the terminal by using `wq`. If you have more than 1 commit, then select the commit that you want to keep by adding `pick` or `p` for shortcut, and add `f` to the commits that you want to squash.
+- If you want to reword the commit that you want to keep, simply change `pick` to `r` for `reword`ing the commit.
+
+<img width="737" alt="image" src="https://github.com/jablue-12/crave/assets/59758243/16b3b766-ddb4-4f23-ba28-b7af27d47277">
+
+5. Once done, exit the interface by hitting `esc` key and doing the command `wq`
+6. Wait for the rebase to complete, and running the command `git log` should only display one commit and it should be ahead of `develop`.
+
+<img width="479" alt="image" src="https://github.com/jablue-12/crave/assets/59758243/ce9d3fb0-f508-400b-94b4-71a0582cf580">
+
+7. Finally, push the squashed commit in your PR by doing `git push --force-with-lease` and then you can select `Merge Pull Request` to merge your changes.
 
 
 
