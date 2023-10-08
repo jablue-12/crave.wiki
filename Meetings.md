@@ -45,6 +45,11 @@
 - Discussed the database architecture for the application. See [Diagram](https://github.com/jablue-12/crave/wiki/Diagrams#database-architecture)
 - Attendance: Xiaoran, Koye, Jared
 
+#### Oct 8th @ 5 - 5:30 PM:
+- Standup meeting with the group to give updates/progress feedback about the tasks that we were assigned to do.
+- Discussed the squash and rebase steps when merging to develop branch.
+- Attendance: Eddie, Koye, Jared
+
 ## Sprint 2
 
 ## Sprint 3
