@@ -50,6 +50,11 @@
 - Discussed the squash and rebase steps when merging to develop branch.
 - Attendance: Eddie, Koye, Jared
 
+#### Oct 12th @ 5 - 5:30 PM:
+- Discussed the sprint 2 requirements including the sequence diagrams, and the testing plan.
+- Decided to use GitHub Actions for setting up the CI/CD pipeline.
+- Attendance: Eddie, Xiaoran, Jared
+
 ## Sprint 2
 
 ## Sprint 3
