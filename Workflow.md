@@ -31,6 +31,11 @@ For example:
 
 <img width="941" alt="image" src="https://github.com/jablue-12/crave/assets/59758243/f0c4a0d3-8115-4204-9dbd-bb83ec6a979e">
 
+- Provide a descriptive title and description, including the issue # as shown below:
+
+![PR-message-example](https://github.com/jablue-12/crave/assets/59758243/5f61bbe7-8eab-4449-9aa2-be7d75f24567)
+
+
 - Wait for approval from other team members.
 - Once PR is approved, squash your commits and rebase the branch to develop. See the steps below.
 
