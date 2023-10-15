@@ -4,9 +4,9 @@
 
 [Gitflow Documentation](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow#:~:text=What%20is%20Gitflow%3F,lived%20branches%20and%20larger%20commits.)
 
-```
-How Gitflow works is there will be 2 branches that will be used to record the history of the project. The first is *main* and the second is *develop*. The *main* branch stores the official release history i.e. sprint 2, sprint 3, etc while *develop* branch serves as an integration branch for features. Every commit (dev-task) that we push will be tagged to the related issue.
-```
+
+> How Gitflow works is there will be 2 branches that will be used to record the history of the project. The first is *main* and the second is *develop*. The *main* branch stores the official release history for every sprint (2-4) while *develop* branch serves as an integration branch for features. Every commit (dev-task) that we push and merge to the develop will be tagged to the related issue.
+
 
 ### Procedures
 When doing a dev task, make sure to branch off from `develop`. You can do this by:
