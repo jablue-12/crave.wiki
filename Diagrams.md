@@ -6,6 +6,22 @@
 ### Database architecture 
 ![Screen Shot 2023-10-08 at 1 20 46 PM](https://github.com/jablue-12/crave/assets/84928885/780f153a-3a09-487b-b954-e94dc624a388)
 
+## Sequence Diagrams
+
+### Account
+Account ...
+
+### Dashboard
+Dashboard ...
+
+### Ordering
+Ordering ...
+
+### Comments & Ratings
+Comments & ratings...
+
+### Real-Time Analytics
+Real-Time Analytics...
 
 
 ## Design Mockups
