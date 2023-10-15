@@ -8,19 +8,19 @@
 
 ## Sequence Diagrams
 
-### Account
+### Account Feature
 Account ...
 
-### Dashboard
+### Dashboard Feature
 Dashboard ...
 
-### Ordering
+### Ordering Feature
 Ordering ...
 
-### Comments & Ratings
+### Comments & Ratings Feature
 Comments & ratings...
 
-### Real-Time Analytics
+### Real-Time Analytics Feature
 Real-Time Analytics...
 
 
