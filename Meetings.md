@@ -55,6 +55,10 @@
 - Decided to use GitHub Actions for setting up the CI/CD pipeline.
 - Attendance: Eddie, Xiaoran, Jared
 
+#### Oct 15th @ 5 - ? PM:
+- ???
+- Attendance:
+
 ## Sprint 2
 
 ## Sprint 3
