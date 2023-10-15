@@ -39,6 +39,8 @@
 - Finished up last edits for project proposal for submission
 - Attendance: Eddie, Koye, Jared
 
+## Sprint 2
+
 #### Oct 4th @ 5:30 - 7 PM:
 - Meeting with the group to create dev tasks for each user story that are in sprint 2
 - Divided our work based on the dev tasks that were created
@@ -56,10 +58,10 @@
 - Attendance: Eddie, Xiaoran, Jared
 
 #### Oct 15th @ 5 - ? PM:
-- ???
-- Attendance:
-
-## Sprint 2
+- Discussed about the work that will be submitted for sprint 2.
+  - Priorities: Login Authentication (backend/frontend), branching strategy document, unit tests, and test plan template.
+- Distributed the workload for the sequence diagrams.
+- Attendance: All members are present
 
 ## Sprint 3
 
