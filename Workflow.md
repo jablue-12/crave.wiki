@@ -1,6 +1,6 @@
 ## Branching
 
-## Branching Strategy 
+### Branching Strategy 
 
 [Gitflow Documentation](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow#:~:text=What%20is%20Gitflow%3F,lived%20branches%20and%20larger%20commits.)
 
