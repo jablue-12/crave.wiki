@@ -1,63 +1,62 @@
 ## Sprint 1
-### Meeting Notes
 
-#### Sept 14th @ 12:30 - 12:45 PM: 
+### Sept 14th @ 12:30 - 12:45 PM: 
 - Briefly met to discuss project technologies and group members.
 - Attendance: Koye, Eddie, Xiaoran
 
-#### Sept 21st @ 12:30 - 1 PM: 
+### Sept 21st @ 12:30 - 1 PM: 
 - Discussed project proposal ideas and potential core features.
 - Attendance: Koye, Eddie, Xiaoran
 
-#### Sept 21st @ 5 - 6:15 PM: 
+### Sept 21st @ 5 - 6:15 PM: 
 - Created and worked on project proposal slides as a group.
 - Attendance: Koye, Eddie, Xiaoran
 
-#### Sept 22nd @ 5:30 - 6:30 PM: 
+### Sept 22nd @ 5:30 - 6:30 PM: 
 - Meeting with TA to discuss project proposal.
 - Notes: ignore driver side, must be functional for restaurants to accept orders, implement geographic data between restaurants and customer locations (postgis), postgres database suggested, first sprint should include accounts, dashboard, ordering features, nginx for reverse proxy mentioned, check TA’s linkedin for some spring tutorials
 - Attendance: Koye, Eddie, Xiaoran
 
-#### Sept 24th @ 4 - 5 PM: 
+### Sept 24th @ 4 - 5 PM: 
 - Meeting to divide the work for the presentation.
 - Setup the github webhook on discord to notify the team whenever there is a change to the repo.
 - Attendance: Koye, Xiaoran, Jared
 
-#### Sept 25th @ 5 - 6 PM: 
+### Sept 25th @ 5 - 6 PM: 
 - Meeting to finalize project presentation slides and preparations for next day presentation.
 - All in attendance 
 
-#### Sept 28th @ 5 - 6 PM:
+### Sept 28th @ 5 - 6 PM:
 - Meeting to finish the project proposal.
 - Decided to prioritize the Account, Dashboards, and Ordering features for Sprint 2, implementing minimal functionality for each to satisfy testing and users (Minimum Viable Product)
 - Created the Architecture Diagram
 - Created the mockup for the Account feature (Dashboards, and Ordering are WIP)
 - Attendance: Eddie, Koye, Jared
 
-#### Sept 29th @ 5 - 5:30 PM:
+### Sept 29th @ 5 - 5:30 PM:
 - Meeting with TA for Sprint 1 evaluation
 - Finished up last edits for project proposal for submission
 - Attendance: Eddie, Koye, Jared
 
 ## Sprint 2
 
-#### Oct 4th @ 5:30 - 7 PM:
+### Oct 4th @ 5:30 - 7 PM:
 - Meeting with the group to create dev tasks for each user story that are in sprint 2
 - Divided our work based on the dev tasks that were created
 - Discussed the database architecture for the application. See [Diagram](https://github.com/jablue-12/crave/wiki/Diagrams#database-architecture)
 - Attendance: Xiaoran, Koye, Jared
 
-#### Oct 8th @ 5 - 5:30 PM:
+### Oct 8th @ 5 - 5:30 PM:
 - Standup meeting with the group to give updates/progress feedback about the tasks that we were assigned to do.
 - Discussed the squash and rebase steps when merging to develop branch.
 - Attendance: Eddie, Koye, Jared
 
-#### Oct 12th @ 5 - 5:30 PM:
+### Oct 12th @ 5 - 5:30 PM:
 - Discussed the sprint 2 requirements including the sequence diagrams, and the testing plan.
 - Decided to use GitHub Actions for setting up the CI/CD pipeline.
 - Attendance: Eddie, Xiaoran, Jared
 
-#### Oct 15th @ 5 - ? PM:
+### Oct 15th @ 5 - 6 PM:
 - Discussed about the work that will be submitted for sprint 2.
   - Priorities: Login Authentication (backend/frontend), branching strategy document, unit tests, and test plan template.
 - Distributed the workload for the sequence diagrams.
