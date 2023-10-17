@@ -22,6 +22,8 @@ Comments & ratings...
 
 ### Real-Time Analytics Feature
 Real-Time Analytics...
+<img width="1713" alt="Screen Shot 2023-10-17 at 12 09 40 PM" src="https://github.com/jablue-12/crave/assets/84928885/77c825a9-31f1-4e7b-8473-8ce8674cdac0">
+
 
 
 ## Design Mockups
