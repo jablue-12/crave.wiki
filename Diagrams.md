@@ -18,11 +18,13 @@ Dashboard ...
 Ordering ...
 
 ### Comments & Ratings Feature
-Comments & ratings...
+
 <img width="1713" alt="Screen Shot 2023-10-17 at 12 09 40 PM" src="https://github.com/jablue-12/crave/assets/84928885/77c825a9-31f1-4e7b-8473-8ce8674cdac0">
 
 ### Real-Time Analytics Feature
-Real-Time Analytics...
+
+![real-time-analytics-sequence-diagram](https://github.com/jablue-12/crave/assets/59758243/d72c64b6-2cda-427b-9b43-6755d9a5936c)
+
 
 ## Design Mockups
 
