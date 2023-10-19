@@ -12,10 +12,13 @@
 Account ...
 
 ### Dashboard Feature
-Dashboard ...
+![Dashboard](https://github.com/jablue-12/crave/assets/113864875/b39765ba-a6aa-46b4-9020-b1bbdce287f9)
+![Menu](https://github.com/jablue-12/crave/assets/113864875/07c99369-0727-404b-b40a-e7effabc8fb3)
+![Dish](https://github.com/jablue-12/crave/assets/113864875/b970b386-c58f-4e1a-8ac2-86a96e3d87e1)
 
 ### Ordering Feature
-Ordering ...
+![Cart](https://github.com/jablue-12/crave/assets/113864875/75b28489-4a7b-439d-be1e-425c9f6e7880)
+![Checkout](https://github.com/jablue-12/crave/assets/113864875/085b2ad2-e99d-4df1-be70-6a51d4311391)
 
 ### Comments & Ratings Feature
 
@@ -32,11 +35,7 @@ Ordering ...
 ![Mockup Account Feature](https://github.com/xiaoran-MENG/crave/assets/59758243/be903e6f-6ffc-4546-86e1-1f2ba24726cc)
 
 ### Dashboard Feature Mockup
-![Dashboard](https://github.com/jablue-12/crave/assets/113864875/b39765ba-a6aa-46b4-9020-b1bbdce287f9)
-![Menu](https://github.com/jablue-12/crave/assets/113864875/07c99369-0727-404b-b40a-e7effabc8fb3)
-![Dish](https://github.com/jablue-12/crave/assets/113864875/b970b386-c58f-4e1a-8ac2-86a96e3d87e1)
 
 ### Ordering Feature Mockup
-![Cart](https://github.com/jablue-12/crave/assets/113864875/75b28489-4a7b-439d-be1e-425c9f6e7880)
-![Checkout](https://github.com/jablue-12/crave/assets/113864875/085b2ad2-e99d-4df1-be70-6a51d4311391)
+
 ### Comments/Ratings Mockup
