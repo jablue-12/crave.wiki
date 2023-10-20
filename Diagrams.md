@@ -9,7 +9,7 @@
 ## Sequence Diagrams
 
 ### Account Feature
-![Account Sequence Diagram](https://github.com/jablue-12/crave/assets/51767287/634c3c6d-7228-4f45-959b-c49cfa5904d5)
+![Account Sequence Diagram](https://github.com/jablue-12/crave/assets/51767287/f546651a-f2dc-40b7-a9bb-80a01d77a515)
 
 ### Dashboard Feature
 **View restaurants dashboard**
