@@ -70,6 +70,12 @@
 - Found a Login/Registration problem from the backend that needed to be fixed.
 - Attendance: All members are present
 
+### Oct 20th @ 10:30 - 11:30 AM:
+- Fixed the problem that was found yesterday about the login/registration.
+- Integrated user authentication backend to frontend.
+- Merged all the work done from develop to main branch
+- Attendance: Eddie, Xiaoran, Jared
+
 ## Sprint 3
 
 ## Sprint 4
