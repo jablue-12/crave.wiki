@@ -64,9 +64,9 @@
 
 ### Oct 19th @ 5 - 7:30 PM:
 - Finished sequence diagrams.
-- Finish test plan documentation.
-- Merge most of the PRs on develop.
-- Close finished issues on github.
+- Finished test plan documentation.
+- Merged most of the PRs on develop.
+- Closed finished issues on github.
 - Found a Login/Registration problem from the backend that needed to be fixed.
 - Attendance: All members are present
 
