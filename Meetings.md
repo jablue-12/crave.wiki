@@ -76,6 +76,10 @@
 - Merged all the work done from develop to main branch
 - Attendance: Eddie, Xiaoran, Jared
 
+### Oct 20th @ 12 - 12:20 PM:
+- Met with the T.A. for evaluation.
+- Attendance: Eddie, Xiaoran, Jared
+
 ## Sprint 3
 
 ## Sprint 4
