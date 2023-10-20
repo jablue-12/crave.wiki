@@ -62,6 +62,14 @@
 - Distributed the workload for the sequence diagrams.
 - Attendance: All members are present
 
+### Oct 19th @ 5 - 7:30 PM:
+- Finished sequence diagrams.
+- Finish test plan documentation.
+- Merge most of the PRs on develop.
+- Close finished issues on github.
+- Found a Login/Registration problem from the backend that needed to be fixed.
+- Attendance: All members are present
+
 ## Sprint 3
 
 ## Sprint 4
