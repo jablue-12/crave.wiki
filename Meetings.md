@@ -82,4 +82,9 @@
 
 ## Sprint 3
 
+### Oct 22nd @ 5 - 6:30 PM:
+- Went over the rubrics for sprint 3 and created dev-tasks that will be worked on for this sprint.
+- Brainstormed ideas that will be covered for the upcoming technique seminar.
+- Attendance: Eddie, Koye, Jared
+
 ## Sprint 4
