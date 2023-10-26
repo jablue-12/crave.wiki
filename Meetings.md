@@ -87,4 +87,9 @@
 - Brainstormed ideas that will be covered for the upcoming technique seminar.
 - Attendance: Eddie, Koye, Jared
 
+### Oct 26th @ 5 - 6:30 PM:
+- Did a retrospective for sprint 2 and talked about what went well, what things we could do differently for the next sprint. See [Sprint 2 Retro](https://miro.com/welcomeonboard/U09NSEVrZEsxeFpHR2p6UENjQWtKRUs5TW42dVFNSkVsSlIxUlROd2hGRWw4N0FPb21kRmtSS3ozdmVRYkE5OHwzNDU4NzY0NTM3Njk0NDU0OTM3fDI=?share_link_id=870093765235)
+- Delegated the topics for the technical seminar
+- Attendance: All members are present
+
 ## Sprint 4
