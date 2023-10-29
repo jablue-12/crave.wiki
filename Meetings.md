@@ -96,4 +96,8 @@
 - Delegated the topics for the technical seminar
 - Attendance: All members are present
 
+### Oct 29th @ 5 - 5:30 PM:
+- Standup meeting with the team, and assigning the rest of the tasks from sprint 3 to the members.
+- Attendance: Xiaoran, Koye, Jared
+
 ## Sprint 4
