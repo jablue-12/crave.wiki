@@ -104,4 +104,9 @@
 - Did a rehearsal for the technical seminar for tomorrow's class and made some adjustments on the slides.
 - Attendance: Xiaoran, Koye, Jared
 
+### Nov 2nd @ 5 - 5:30 PM:
+- Short standup meeting with the team.
+- Discussed any updates and blockers on the tasks that each individual is working on.
+- Attendance: Xiaoran, Eddie, Jared
+
 ## Sprint 4
