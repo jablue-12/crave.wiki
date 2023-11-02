@@ -100,4 +100,8 @@
 - Standup meeting with the team, and assigning the rest of the tasks from sprint 3 to the members.
 - Attendance: Xiaoran, Koye, Jared
 
+### Nov 1st @ 5 - 6 PM:
+- Did a rehearsal for the technical seminar for tomorrow's class and made some adjustments on the slides.
+- Attendance: Xiaoran, Koye, Jared
+
 ## Sprint 4
