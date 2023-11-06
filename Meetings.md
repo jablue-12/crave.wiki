@@ -109,4 +109,11 @@
 - Discussed any updates and blockers on the tasks that each individual is working on.
 - Attendance: Xiaoran, Eddie, Jared
 
+### Nov 5th @ 5 - 6:30 PM:
+- Standup meeting with the team. Talked about our dev-task updates and did a few demos for branches that are currently on Pull Request.
+- Went over the technical seminar slides again to see if we are within the 13-15min presentation range.
+- Evaluated the teams that did their technique seminar last week.
+- Discussed about the future tasks that we will need such as the `Role base authentication`, `retrieving the authenticated user`, and the concerns with the `map user story`. We might end up having to create fake data for the menus as most APIs (Skip, DoorDash) need subscription.
+- Attendance: All members are present
+
 ## Sprint 4
