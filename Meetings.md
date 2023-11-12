@@ -116,4 +116,9 @@
 - Discussed about the future tasks that we will need such as the `Role base authentication`, `retrieving the authenticated user`, and the concerns with the `map user story`. We might end up having to create fake data for the menus as most APIs (Skip, DoorDash) need subscription.
 - Attendance: All members are present
 
+### Nov 9th @ 5 - 6:00 PM:
+- Evaluated the remaining teams that did their technical seminar presentation.
+- Standup meeting with the team to talk about updates/blockers on our tasks.
+- Attendance: All members are present
+
 ## Sprint 4
