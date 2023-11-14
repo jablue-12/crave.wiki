@@ -121,4 +121,10 @@
 - Standup meeting with the team to talk about updates/blockers on our tasks.
 - Attendance: All members are present
 
+### Nov 13th @ 5:30 - 6:15 PM:
+- Standup meeting with the team to talk about updates/blockers on our tasks.
+- Showed demo of the current status of `develop` branch.
+- Delegated tasks for testing (Acceptance, Unit, Integration)
+- Attendance: All members are present
+
 ## Sprint 4
