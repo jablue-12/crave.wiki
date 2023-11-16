@@ -1,5 +1,5 @@
 # Account Feature
-## Scenario: 
+## Scenario for creating an account: 
 > As a new user, I want to be able to create a new account so that I can start ordering food and keep track of my orders. [User Story](https://github.com/jablue-12/crave/issues/1)
 
 - I open the Crave web application.
