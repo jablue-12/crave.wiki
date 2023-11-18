@@ -127,4 +127,12 @@
 - Delegated tasks for testing (Acceptance, Unit, Integration)
 - Attendance: All members are present
 
+### Nov 16th @ 7:00 - 7:30 PM:
+- Standup meeting with the team to talk about updates/blockers on our tasks.
+- Attendance: All members are present
+
+### Nov 17th @ 5:20 - 5:45 PM:
+- Met with the T.A. for project evaluation.
+- Attendance: All members are present
+
 ## Sprint 4
