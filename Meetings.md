@@ -136,3 +136,11 @@
 - Attendance: All members are present
 
 ## Sprint 4
+
+### Nov 20th @ 6 - 7 PM:
+- Meeting with the team for retrospective, and sprint planning.
+- Discussed the rubric for sprint 4, and created dev-tasks.
+![image](https://github.com/jablue-12/crave/assets/59758243/f8031291-e175-44ae-922c-158e7d284ada)
+![image](https://github.com/jablue-12/crave/assets/59758243/f2b73a63-6748-490d-a246-9b1679a3f6fd)
+
+- Attendance: All members are present
