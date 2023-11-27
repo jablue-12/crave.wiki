@@ -144,3 +144,8 @@
 ![image](https://github.com/jablue-12/crave/assets/59758243/f2b73a63-6748-490d-a246-9b1679a3f6fd)
 
 - Attendance: All members are present
+
+### Nov 22nd @ 5 - 6 PM:
+- Standup meeting with the team to discuss about any updates/blockers on the tasks.
+
+- Attendance: All members are present
