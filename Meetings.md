@@ -147,5 +147,20 @@
 
 ### Nov 22nd @ 5 - 6 PM:
 - Standup meeting with the team to discuss about any updates/blockers on the tasks.
-
 - Attendance: All members are present
+
+### Nov 26th @ 6-7 PM:
+- Standup meeting with the team to discuss about any updates/blockers on the tasks.
+- Also discussed about the presentation slides.
+- Attendance: Xiaoran, Koye, Jared
+
+### Nov 28th @ 5-6:30 PM:
+- Standup meeting with the team to discuss about any updates/blockers on the tasks.
+- Deployed all of the work to the production (main) branch.
+- Started making slides for the presentation/demo.
+- Attendance: Xiaoran, Koye, Jared
+
+### Nov 29th @ 6-7 PM:
+- Made some hotfixes on the production such as UI fixes and minor bug issues that were found while testing the prod.
+- Finalized the slides for the presentation/demo tomorrow.
+- Attendance: Xiaoran, Koye, Jared
