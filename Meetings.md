@@ -160,7 +160,7 @@
 - Started making slides for the presentation/demo.
 - Attendance: Xiaoran, Koye, Jared
 
-### Nov 29th @ 6-7 PM:
+### Nov 29th @ 5-7 PM:
 - Made some hotfixes on the production such as UI fixes and minor bug issues that were found while testing the prod.
 - Finalized the slides for the presentation/demo tomorrow.
 - Attendance: Xiaoran, Koye, Jared
