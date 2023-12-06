@@ -49,7 +49,7 @@ docker run -d \
   jablue12/crave-backend:1.0
 ```
 
-Note that when running the backend, you must first run the latest postgres. See instructions below.
+Note that when running the backend, you must first run the postgresDB. See instructions below.
 
 
 ### Postgres
