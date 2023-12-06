@@ -4,7 +4,7 @@ This page contains all the commands needed to execute the project from DockerHub
 
 **Side note:**
 > There are some data already generated for you when you run the application i.e. dishes, and accounts.
-> The created accounts will be userdemo@gmail.com and admindemo@gmail.com, both containing the password `demo`. You are still able to create your own account but by default, the created account will have the USER as the role. The `ADMIN` role is not available on the frontend, but it is on the backend through using Postman to make a post request.
+> The created accounts will be userdemo@gmail.com and admindemo@gmail.com, both containing the password `demo`. You are still able to create your own account but by default, the created account will have the `USER` as the role. The `ADMIN` role is not available on the frontend, but it is on the backend through using Postman to make a post request.
 > The difference between the two roles is that `USER` is allowed to order dishes on the menu whereas `ADMIN` can create the dishes they want to display on the menu.
 
 ### All repositories
