@@ -22,7 +22,7 @@ docker pull jablue12/crave-frontend:1.0
 
 Command Execution:
 ```
-docker run -d -p 3000:80 --name crave-frontend jablue12/crave-frontend:1.0
+docker run -d -p 3000:3000 --name crave-frontend jablue12/crave-frontend:1.0
 ```
 
 ### Backend
@@ -41,7 +41,7 @@ Command execution:
 
 The given SECRET_KEY value is a temporary key and not used in production. Feel free to use your own key value.
 ```
-docker run -d -e DB_URL=jdbc:postgresql://crave-postgres-container:5432/crave -e DB_USERNAME=postgres -e DB_PASSWORD=crave -e SPRING_PROFILES_ACTIVE=docker -e SECRET_KEY=b9064b1d7f784aedc4b0f14db10ac33dfc0b1679c6cb8c12c0a2c367f6f32a30d86a399ca9c7f6d854f105f162c96c88cc8a24d781ea9f61bf10750cb7bf4bafab84849a8b6a5e1d2f0e3a2c9f --name crave-backend jablue12/crave-backend:1.0
+docker run -d -p 8080:8080 -e DB_URL=jdbc:postgresql://crave-postgres-container:5432/crave -e DB_USERNAME=postgres -e DB_PASSWORD=crave -e SPRING_PROFILES_ACTIVE=docker -e SECRET_KEY=b9064b1d7f784aedc4b0f14db10ac33dfc0b1679c6cb8c12c0a2c367f6f32a30d86a399ca9c7f6d854f105f162c96c88cc8a24d781ea9f61bf10750cb7bf4bafab84849a8b6a5e1d2f0e3a2c9f --name crave-backend jablue12/crave-backend:1.0
 ```
 
 Note that when running the backend, you must first run the postgresDB. See instructions below.
