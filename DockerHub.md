@@ -1,4 +1,6 @@
-## This page contains all the commands needed to execute the project from DockerHub.
+## Docker commands
+
+This page contains all the commands needed to execute the project from DockerHub.
 
 ### All repositories
 DockerHub repositories are located at: 
