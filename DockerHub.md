@@ -64,7 +64,7 @@ Command execution:
 docker run -d --name crave-postgres-container -e POSTGRES_USER=postgres -e POSTGRES_PASSWORD=crave -e POSTGRES_DB=crave -p 5432:5432 postgres:latest
 ```
 
-Connecting to the database:
+[OPTIONAL] Connecting to the database:
 ```
 docker exec -it crave-postgres-container psql -U postgres -d crave
 ```
