@@ -22,9 +22,7 @@ docker pull jablue12/crave-frontend:1.0
 
 Command Execution:
 ```
-docker run -d -p 3000:80 \
-  --name crave-frontend \
-  jablue12/crave-frontend:1.0
+docker run -d -p 3000:80 --name crave-frontend jablue12/crave-frontend:1.0
 ```
 
 ### Backend
@@ -41,12 +39,7 @@ docker pull jablue12/crave-backend:1.0
 
 Command execution:
 ```
-docker run -d \
-  -e DB_URL=jdbc:postgresql://crave-postgres-container:5432/crave \
-  -e DB_USERNAME=postgres \
-  -e DB_PASSWORD=crave \
-  --name crave-backend \
-  jablue12/crave-backend:1.0
+docker run -d -e DB_URL=jdbc:postgresql://crave-postgres-container:5432/crave -e DB_USERNAME=postgres -e DB_PASSWORD=crave --name crave-backend jablue12/crave-backend:1.0
 ```
 
 Note that when running the backend, you must first run the postgresDB. See instructions below.
@@ -61,12 +54,6 @@ docker pull postgres:latest
 
 Command execution:
 ```
-docker run -d \
-  --name crave-postgres-container \
-  -e POSTGRES_USER=postgres \
-  -e POSTGRES_PASSWORD=crave \
-  -e POSTGRES_DB=crave \
-  -p 5432:5432 \
-  postgres:latest
+docker run -d --name crave-postgres-container -e POSTGRES_USER=postgres -e POSTGRES_PASSWORD=crave -e POSTGRES_DB=crave -p 5432:5432 postgres:latest
 ```
 
