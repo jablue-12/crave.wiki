@@ -27,6 +27,26 @@ Enter the `LOGIN` button once you filled the login information. Unless you enter
 
 ![image](https://github.com/jablue-12/crave/assets/59758243/132e2dae-adc4-49ad-95b7-dff197db9af5)
 
+## Updating user information
+
+To update the user information i.e. name, email and password, navigate to the profile page by selecting the profile icon and clicking `Profile`. 
+
+You should be able to see a form for updating your profile as shown below.
+
+![image](https://github.com/jablue-12/crave/assets/59758243/cf0547e7-6aac-4083-986f-cecdb55d3dd7)
+
+Now to update the user information, you must enter the values for all the fields. If you want to keep the a specific field to be the same, then just provide the same value in the field.
+
+For this example, I only want to update the first name and the password.
+
+![image](https://github.com/jablue-12/crave/assets/59758243/717381ee-3b3c-4010-a509-5c034d837adb)
+
+Clicking the `UPDATE PROFILE` button should give me message back if the process has been successful or not. If it is successful, I should be able to see my updated information and be able to login with my updated password.
+
+![image](https://github.com/jablue-12/crave/assets/59758243/aff8f79b-15cb-4233-9195-dbb8a68f66d4)
+
+
+
 
 # Dashboards
 
