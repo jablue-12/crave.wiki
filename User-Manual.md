@@ -45,6 +45,12 @@ Clicking the `UPDATE PROFILE` button should give me message back if the process 
 
 ![image](https://github.com/jablue-12/crave/assets/59758243/aff8f79b-15cb-4233-9195-dbb8a68f66d4)
 
+## Logout
+
+To logout, simply navigate to the profile icon and select `Logout` to logout as a user.
+
+![image](https://github.com/jablue-12/crave/assets/59758243/aeb158b3-bef5-47ac-bd2a-eeb1e34ccb13)
+
 
 
 
