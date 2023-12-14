@@ -88,6 +88,14 @@ To create a dish, login as an admin, and select the burger & drink icon beside t
 
 ![image](https://github.com/jablue-12/crave/assets/59758243/1eb17301-5655-4bda-8104-142a710f27d7)
 
+Fill out the fields for creating a dish. For this example, I will use Red Velvet Cake as the dish.
+
+![image](https://github.com/jablue-12/crave/assets/59758243/becdf3e5-9eb7-43c5-9ead-3d36e1934e78)
+
+Note that you can select multiple ingredients on the dropdown, as well as provide an image for the specific dish.
+
+Once satisfied with the fields, select `ADD DISH` button to create the dish. 
+
 ## Ingredient Creation
 
 Similarly, you can create ingredients for a specific dish i.e. the ingredients are not shown on the select-dropdown when creating a dish.
