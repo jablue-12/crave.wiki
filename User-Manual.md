@@ -88,4 +88,17 @@ To create a dish, login as an admin, and select the burger & drink icon beside t
 
 ![image](https://github.com/jablue-12/crave/assets/59758243/1eb17301-5655-4bda-8104-142a710f27d7)
 
+## Ingredient Creation
+
+Similarly, you can create ingredients for a specific dish i.e. the ingredients are not shown on the select-dropdown when creating a dish.
+
+Simply enter the required fields and you can create the ingredient as shown below.
+
+![image](https://github.com/jablue-12/crave/assets/59758243/7771424d-b5de-4345-9f15-da379a6add00)
+
+Once submitted, you should be able to see a feedback message whether the ingredient has been created successfully or not.
+
+![image](https://github.com/jablue-12/crave/assets/59758243/6143371d-4326-40e3-bd89-366cd9cb34cb)
+
+
 
