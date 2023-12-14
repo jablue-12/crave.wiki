@@ -78,6 +78,8 @@ Hitting the `ADD` button should add the comment to that specific dish as shown b
 
 # Ordering
 
+Ordering stuff goes here...
+
 # Dish And Ingredient Creation
 
 For this feature, only admin has the ability to create dishes and ingredients. You cannot register as an admin from the frontend since we do not want many `admins` to create random dishes and ingredients. Thus, admin creation is only accessible through the use of backend.
