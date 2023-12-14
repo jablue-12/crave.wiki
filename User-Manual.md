@@ -52,11 +52,21 @@ To logout, simply navigate to the profile icon and select `Logout` to logout as 
 ![image](https://github.com/jablue-12/crave/assets/59758243/aeb158b3-bef5-47ac-bd2a-eeb1e34ccb13)
 
 
-
-
 # Dashboards
 
 # Commenting
+
+## Commenting on a dish
+
+To comment on a specific dish, simply select the add icon under the `COMMENTS` section. This should open a modal window that lets you enter your comment.
+
+![image](https://github.com/jablue-12/crave/assets/59758243/3ab3f49e-0159-44bd-bf13-011d92290317)
+
+Hitting the `ADD` button should add the comment to that specific dish as shown below.
+
+![image](https://github.com/jablue-12/crave/assets/59758243/c02cb8d1-fc00-417d-9f0c-0552a0fd2e10)
+
+
 
 # Ordering
 
