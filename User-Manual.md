@@ -94,7 +94,14 @@ Fill out the fields for creating a dish. For this example, I will use Red Velvet
 
 Note that you can select multiple ingredients on the dropdown, as well as provide an image for the specific dish.
 
-Once satisfied with the fields, select `ADD DISH` button to create the dish. 
+Once satisfied with the fields, select `ADD DISH` button to create the dish and wait for a feedback message to see if it created successfully.
+
+![image](https://github.com/jablue-12/crave/assets/59758243/e86e33e3-3d03-4ebb-ad76-b866d4accb1c)
+
+Once done, go back to the dashboards page, and you should be able to see the new dish that you created.
+
+![image](https://github.com/jablue-12/crave/assets/59758243/50431c74-57b4-4c18-a044-68d57f47e9ed)
+
 
 ## Ingredient Creation
 
