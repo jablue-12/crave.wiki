@@ -53,15 +53,14 @@ To logout, simply navigate to the profile icon and select `Logout` to logout as 
 
 
 # Dashboards
-To filter dishes by tags, select the tags from the tags menu. The dishes that match any of the selected tags would be displayed.  
-![image](https://github.com/jablue-12/crave/assets/113864875/506b465b-eda9-419d-878a-7060423f9cfd)
-  
-To sort dishes by rating or price, click on the sorting option.  
-To reverse the order, click on the Reverse checkbox.  
-![image](https://github.com/jablue-12/crave/assets/113864875/4f5f7d39-d0c2-4cd3-9868-61fd85509707)
-  
-To display the dishes on sale, click on the On Sale checkbox.  
-![image](https://github.com/jablue-12/crave/assets/113864875/76904c67-8f94-47a7-92eb-2dbae31c9ab6)
+
+## Chat GPT feature
+
+chat gpt feature stuff...
+
+## Filters
+
+filtering...
 
 # Commenting
 
@@ -80,3 +79,13 @@ Hitting the `ADD` button should add the comment to that specific dish as shown b
 # Ordering
 
 # Dish And Ingredient Creation
+
+For this feature, only admin has the ability to create dishes and ingredients. You cannot register as an admin from the frontend since we do not want many `admins` to create random dishes and ingredients. Thus, admin creation is only accessible through the use of backend.
+
+## Dish Creation
+
+To create a dish, login as an admin, and select the burger & drink icon beside the name as shown below.
+
+![image](https://github.com/jablue-12/crave/assets/59758243/1eb17301-5655-4bda-8104-142a710f27d7)
+
+
