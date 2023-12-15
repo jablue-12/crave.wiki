@@ -67,6 +67,16 @@ To view the featured dishes, use the swiper by click on the left and right arrow
 To view the dishes, use the scroll bar to scroll through the dishes  
 ![image](https://github.com/jablue-12/crave/assets/113864875/5c40b023-13e5-4ff3-947f-ca7d7b57bab4)
 
+## Viewing dish details  
+To add the dish to the shopping cart, click on the "Buy" button. The button will turn to "Add" with the quantity next to it. 
+![image](https://github.com/jablue-12/crave/assets/113864875/881654bf-cec2-4b10-82e7-266d2bb61c8c)
+To increate the quantity, click on the "Add" button.  
+![image](https://github.com/jablue-12/crave/assets/113864875/36994e3c-aff0-4dfa-bcaa-e13c633a7e23)
+To view dish description, mouse over the description button to see it pop up  
+![image](https://github.com/jablue-12/crave/assets/113864875/1fc7d839-5dda-41f3-a220-181a3f217f8e)  
+To get recommended side dish, click on the "Pair With" button to trigger OpenAI API  
+![image](https://github.com/jablue-12/crave/assets/113864875/ef9abc83-8bf3-4d0a-8581-7d23442f1743)  
+
 
 ## Filters
 
