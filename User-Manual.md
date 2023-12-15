@@ -99,6 +99,11 @@ The map shows you where you are and the closest branch where you can go pick up 
 To place the order, click on the "Pay Order" button  
 ![image](https://github.com/jablue-12/crave/assets/113864875/afd20617-4e49-42be-a766-0b9bab3e7475)  
 
+You can easily check your order(s) by going to your profile and selecting the `Past Orders` tab.
+
+![image](https://github.com/jablue-12/crave/assets/59758243/86ec3b76-a95d-4523-bf1c-f1fbf92aa955)
+
+
 # Dish And Ingredient Creation
 
 For this feature, only admin has the ability to create dishes and ingredients. You cannot register as an admin from the frontend since we do not want many `admins` to create random dishes and ingredients. Thus, admin creation is only accessible through the use of backend (endpoint).
