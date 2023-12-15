@@ -54,11 +54,19 @@ To logout, simply navigate to the profile icon and select `Logout` to logout as 
 
 # Dashboards
 ## Using the toolbar
-To filter dishes by tags, select the tags under the "Tags" section. The dishes matching any of the selected tags will be displayed.
-To sort the dishes by rating or price, use the filter option under "Filter."
-To reverse the order of the sorted dishes, click on the "Reverse" checkbox.
-To only display dishes on sale, click on the "On Sale" checkbox.
+To filter dishes by tags, select the tags under the "Tags" section. The dishes matching any of the selected tags will be displayed.  
+To sort the dishes by rating or price, use the filter option under "Filter."  
+To reverse the order of the sorted dishes, click on the "Reverse" checkbox.  
+To only display dishes on sale, click on the "On Sale" checkbox.  
 ![image](https://github.com/jablue-12/crave/assets/113864875/ed7c8ee9-1c56-4933-b96a-17cef89413ca)
+
+## Viewing the menu
+To view the featured dishes, use the swiper by click on the left and right arrows  
+![image](https://github.com/jablue-12/crave/assets/113864875/03e3b851-dd14-49e5-8f39-d945a65a0444)  
+
+To view the dishes, use the scroll bar to scroll through the dishes  
+![image](https://github.com/jablue-12/crave/assets/113864875/5c40b023-13e5-4ff3-947f-ca7d7b57bab4)
+
 
 ## Filters
 
