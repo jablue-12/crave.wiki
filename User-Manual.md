@@ -92,7 +92,8 @@ Hitting the `ADD` button should add the comment to that specific dish as shown b
 # Ordering
 To place your order, you must be an registered user and have logged in.  
 Then click on the shopping bag icon in the nav bar to view you cart  
-You will find map icon that will display a Google map upon clicking.  
+![image](https://github.com/jablue-12/crave/assets/113864875/3a5ed953-e884-4769-9a53-daa70ed99877)  
+You will find the map icon that will display a Google map upon clicking.  
 ![image](https://github.com/jablue-12/crave/assets/113864875/0cc4c0e3-43e2-4f51-a407-1202fdc0e373)  
 The map shows you where you are and the closest branch where you can go pick up your order.  
 To place the order, click on the "Pay Order" button  
